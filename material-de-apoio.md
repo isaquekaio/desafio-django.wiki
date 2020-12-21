@@ -17,3 +17,5 @@
 * [Multi Usuário - Django](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html)
 
 * [Django e CSV](https://www.youtube.com/watch?v=xP6280zkIbo&list=PLsGCdfxkV9urGuWPcHpPQsl59Rp0SANQu&index=2)
+
+* [Deploy do Django no Heroku](https://www.youtube.com/watch?v=wsi0xpHUM00)
